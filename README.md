@@ -32,7 +32,21 @@ We compared several regression techniques to find the most accurate model:
 
 ## Results
 
-The models were evaluated using R², MSE, RMSE, and MAE. Detailed performance metrics and visualizations (Actual vs. Predicted, Correlation Heatmaps, etc.) can be found in the notebook.
+The models were evaluated using R², MSE, RMSE, and MAE. The **Hybrid Stacking Model** (XGBoost + Random Forest) provided the best performance.
+
+### Visualizations
+
+#### 1. Correlation Heatmap
+![Correlation Heatmap](plots/correlation_heatmap.png)
+*This heatmap shows the relationship between input parameters (Speed, TA, Wire Feed, Voltage) and the output bead geometry.*
+
+#### 2. Model Performance Comparison
+![Model Comparison](plots/model_comparison.png)
+*Comparison of R² scores across different machine learning models.*
+
+#### 3. Actual vs. Predicted (Hybrid Model)
+![Actual vs Predicted](plots/actual_vs_predicted.png)
+*Scatter plots showing the high accuracy of the Hybrid model in predicting Bead Height, Width, and Depth.*
 
 ## How to Use
 
